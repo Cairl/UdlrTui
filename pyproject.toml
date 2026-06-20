@@ -1,0 +1,37 @@
+[build-system]
+requires = ["flit_core>=3.4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "udlrtui"
+version = "0.1.0"
+description = "Up, Down, Left, Right — a zero-dependency TUI toolkit for keyboard-navigable terminal interfaces on Windows."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Kairl"},
+]
+keywords = ["tui", "terminal", "cli", "keyboard", "windows", "ansi", "catppuccin"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Terminals",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Kairl/UdlrTui"
+Repository = "https://github.com/Kairl/UdlrTui"
+
+[tool.flit.module]
+name = "udlrtui"
